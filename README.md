@@ -107,9 +107,9 @@ This repo contains a list of languages that currently compile to or have their V
 
 > .NET Framework is a software framework developed by Microsoft that runs primarily on Microsoft Windows. It includes a large class library named Framework Class Library (FCL) and provides language interoperability (each language can use code written in other languages) across several programming languages.
 
-* [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) - a web UI framework using C#/Razor and HTML, running client-side via WebAssembly. Source is maintained on [ASP.Net Core](https://github.com/dotnet/aspnetcore) ⭐ 38,542 | 🐛 4,532 | 🌐 C# | 📅 2026-11-22 repo.
+* [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) - a web UI framework using C#/Razor and HTML, running client-side via WebAssembly. Source is maintained on [ASP.Net Core](https://github.com/dotnet/aspnetcore) ⭐ 38,539 | 🐛 4,548 | 🌐 C# | 📅 2026-11-23 repo.
 * [Mono](https://github.com/mono/mono/tree/master/sdks/wasm) ⭐ 11,475 | 🐛 2,265 | 🌐 C# | 📅 2024-08-27 - an open source implementation of Microsoft's .NET Framework based on the ECMA standards for C# and the Common Language Runtime. For a real-work example, see this repository which contains the [Windows 10 calculator](https://github.com/nventive/calculator) ⭐ 413 | 🐛 61 | 🌐 C# | 📅 2026-10-14. The application is built using standard C++ 11 and C++/CX, with a calculation engine that dates back from 1995. Made by possible with mono via [Uno Platform](https://platform.uno/a-piece-of-windows-10-is-now-running-on-webassembly-natively-on-ios-and-android/).
-* [NativeAOT-LLVM](https://github.com/dotnet/runtimelab/tree/feature/NativeAOT-LLVM) ⭐ 1,627 | 🐛 256 | 📅 2026-11-20 - an experimental fork of the CoreCLR .NET runtime that compiles .NET applications into single-file executables, with the primary target being WASM
+* [NativeAOT-LLVM](https://github.com/dotnet/runtimelab/tree/feature/NativeAOT-LLVM) ⭐ 1,626 | 🐛 258 | 📅 2026-11-23 - an experimental fork of the CoreCLR .NET runtime that compiles .NET applications into single-file executables, with the primary target being WASM
 * [Bolero](https://fsbolero.io/) - Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloaded templates, type-safe endpoints, advanced routing and remoting capabilities, and more.
 
 ***
@@ -128,7 +128,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > AssemblyScript is a new compiler targeting WebAssembly while utilizing TypeScript's syntax and node's vibrant ecosystem. Instead of requiring complex toolchains to set up, you can simply npm install it - or run it in a browser.
 
-* [AssemblyScript](https://github.com/AssemblyScript/assemblyscript) ⭐ 18,044 | 🐛 220 | 🌐 WebAssembly | 📅 2026-10-18 - main repository.
+* [AssemblyScript](https://github.com/AssemblyScript/assemblyscript) ⭐ 18,044 | 🐛 219 | 🌐 WebAssembly | 📅 2026-10-18 - main repository.
 
 ***
 
@@ -187,7 +187,7 @@ This repo contains a list of languages that currently compile to or have their V
 > C is a general-purpose, imperative computer programming language, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
 > C was originally developed by Dennis Ritchie between 1969 and 1973 at Bell Labs,\[6] and used to re-implement the Unix operating system.
 
-* [Emscripten](https://github.com/kripken/emscripten) ⭐ 27,791 | 🐛 2,552 | 🌐 C++ | 📅 2026-11-22 - an LLVM-to-JavaScript/Webassembly compiler. It takes LLVM bitcode - which can be generated from C/C++, using llvm-gcc (DragonEgg) or clang, or any other language that can be converted into LLVM - and compiles that into JavaScript or wasm.
+* [Emscripten](https://github.com/kripken/emscripten) ⭐ 27,792 | 🐛 2,554 | 🌐 C++ | 📅 2026-11-23 - an LLVM-to-JavaScript/Webassembly compiler. It takes LLVM bitcode - which can be generated from C/C++, using llvm-gcc (DragonEgg) or clang, or any other language that can be converted into LLVM - and compiles that into JavaScript or wasm.
 * [Cheerp](https://github.com/leaningtech/cheerp-meta) ⭐ 1,189 | 🐛 5 | 🌐 JavaScript | 📅 2025-09-24 - an open-source, enterprise-grade C/C++ compiler for Web applications. Cheerp can compile virtually any C/C++ code to WebAssembly and/or JavaScript.
 
 ***
@@ -259,7 +259,7 @@ This repo contains a list of languages that currently compile to or have their V
 > * Integrated DOM & Styling: Write HTML elements and scoped CSS directly in components.
 > * View Control Flow: Declarative `<if>`, `<else>`, and `<for>` tags for conditional rendering and iteration.
 
-* [Coi](https://github.com/io-eric/coi) ⭐ 568 | 🐛 1 | 🌐 C++ | 📅 2026-11-16 - main repository.
+* [Coi](https://github.com/io-eric/coi) ⭐ 568 | 🐛 1 | 🌐 C++ | 📅 2026-11-23 - main repository.
 
 ***
 
@@ -273,8 +273,8 @@ This repo contains a list of languages that currently compile to or have their V
 > * Have compile-time evaluation and generation of code, to avoid boilerplate code.
 > * Compile to efficient native code.
 
-* [Crystal](https://github.com/crystal-lang/crystal) ⭐ 20,515 | 🐛 2,157 | 🌐 Crystal | 📅 2026-11-22 - main repository
-* [POC PR](https://github.com/crystal-lang/crystal/pull/10870) ⭐ 20,515 | 🐛 2,157 | 🌐 Crystal | 📅 2026-11-22 - PR adding initial support for WebAssembly
+* [Crystal](https://github.com/crystal-lang/crystal) ⭐ 20,516 | 🐛 2,159 | 🌐 Crystal | 📅 2026-11-22 - main repository
+* [POC PR](https://github.com/crystal-lang/crystal/pull/10870) ⭐ 20,516 | 🐛 2,159 | 🌐 Crystal | 📅 2026-11-22 - PR adding initial support for WebAssembly
 
 ***
 
@@ -290,7 +290,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > D is a general-purpose programming language with static typing, systems-level access, and C-like syntax.
 
-* [LDC](https://github.com/ldc-developers/ldc) ⭐ 1,386 | 🐛 595 | 🌐 D | 📅 2026-11-21 - LLVM-based D compiler, which can generate WASM since version 1.11.0.
+* [LDC](https://github.com/ldc-developers/ldc) ⭐ 1,386 | 🐛 595 | 🌐 D | 📅 2026-11-23 - LLVM-based D compiler, which can generate WASM since version 1.11.0.
 
 ***
 
@@ -298,8 +298,8 @@ This repo contains a list of languages that currently compile to or have their V
 
 > An approachable, portable, and productive language for high-quality apps on any platform
 
-* [sdk](https://github.com/dart-lang/sdk) ⭐ 11,365 | 🐛 8,571 | 🌐 Dart | 📅 2026-11-21 - The Dart SDK, including the VM, dart2js, core libraries, and more.
-* [language](https://github.com/dart-lang/language) ⭐ 2,944 | 🐛 1,294 | 🌐 TeX | 📅 2026-11-20 - Design of the Dart language
+* [sdk](https://github.com/dart-lang/sdk) ⭐ 11,366 | 🐛 8,573 | 🌐 Dart | 📅 2026-11-23 - The Dart SDK, including the VM, dart2js, core libraries, and more.
+* [language](https://github.com/dart-lang/language) ⭐ 2,945 | 🐛 1,293 | 🌐 TeX | 📅 2026-11-23 - Design of the Dart language
 * [Use via Flutter](https://flutter.dev/wasm) - How to compile Dart to WebAssembly for a Flutter Web application
 
 ***
@@ -316,7 +316,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Eel is a small language used for, among other things, writing visualizer "presets" for [Milkdrop](http://www.geisswerks.com/milkdrop/), the music visualization program which came with [Winamp](https://en.wikipedia.org/wiki/Winamp).
 
-* [eel-wasm](https://github.com/captbaritone/eel-wasm) ⭐ 62 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-04 - Compiles Milkdrop flavored Eel to Wasm in the browser. Intended to become a component of [Butterchurn](https://github.com/jberg/butterchurn) ⭐ 2,000 | 🐛 26 | 🌐 JavaScript | 📅 2026-04-20, a WebGL implementation of the Milkdrop Visualizer.
+* [eel-wasm](https://github.com/captbaritone/eel-wasm) ⭐ 62 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-04 - Compiles Milkdrop flavored Eel to Wasm in the browser. Intended to become a component of [Butterchurn](https://github.com/jberg/butterchurn) ⭐ 2,002 | 🐛 26 | 🌐 JavaScript | 📅 2026-04-20, a WebGL implementation of the Milkdrop Visualizer.
 
 ***
 
@@ -344,7 +344,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Faust (Functional Audio Stream) is a functional programming language specifically designed for real-time signal processing and synthesis. A distinctive characteristic of Faust is to be fully compiled.
 
-* [Faust](https://github.com/grame-cncm/faust) ⭐ 3,217 | 🐛 200 | 🌐 C++ | 📅 2026-11-22 - main repository.
+* [Faust](https://github.com/grame-cncm/faust) ⭐ 3,220 | 🐛 199 | 🌐 C++ | 📅 2026-11-23 - main repository.
 
 ***
 
@@ -369,8 +369,8 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Go is a statically typed compiled language in the tradition of C, with memory safety, garbage collection, structural typing, and CSP-style concurrent programming features added.
 
-* [Go](https://github.com/golang/go) ⭐ 140,150 | 🐛 9,931 | 🌐 Go | 📅 2026-11-22 - main repository.
-* [TinyGo](https://github.com/aykevl/tinygo) ⭐ 17,926 | 🐛 526 | 🌐 Go | 📅 2026-11-22 - a subset of Go targeted to embedded devices and WebAssembly.
+* [Go](https://github.com/golang/go) ⭐ 140,145 | 🐛 9,924 | 🌐 Go | 📅 2026-11-23 - main repository.
+* [TinyGo](https://github.com/aykevl/tinygo) ⭐ 17,931 | 🐛 531 | 🌐 Go | 📅 2026-11-23 - a subset of Go targeted to embedded devices and WebAssembly.
 
 ***
 
@@ -408,7 +408,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Janet makes a good system scripting language, or a language to embed in other programs. It's like a "modern Lisp", featuring great and easy C interop and a variety of data types like arrays, structs, tables, etc.
 
-* [Janet](https://github.com/janet-lang/janet) ⭐ 4,493 | 🐛 67 | 🌐 C | 📅 2026-11-21 - main repository. You can try it out [here](https://janet-lang.org/#Try-It).
+* [Janet](https://github.com/janet-lang/janet) ⭐ 4,494 | 🐛 67 | 🌐 C | 📅 2026-11-22 - main repository. You can try it out [here](https://janet-lang.org/#Try-It).
 
 ***
 
@@ -417,10 +417,10 @@ This repo contains a list of languages that currently compile to or have their V
 > Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is intended to let application developers "write once, run anywhere" (WORA), meaning that compiled Java code can run on all platforms that support Java without the need for recompilation.
 > Java was originally developed by James Gosling at Sun Microsystems and released in 1995 as a core component of Sun Microsystems' Java platform. The language derives much of its syntax from C and C++, but it has fewer low-level facilities than either of them.
 
-* [TeaVM](https://github.com/konsoletyper/teavm) ⭐ 3,148 | 🐛 190 | 🌐 Java | 📅 2026-11-22 - an ahead-of-time translating compiler (transpiler) of Java bytecode, that's capable of emitting JavaScript and WebAssembly.
+* [TeaVM](https://github.com/konsoletyper/teavm) ⭐ 3,149 | 🐛 193 | 🌐 Java | 📅 2026-11-23 - an ahead-of-time translating compiler (transpiler) of Java bytecode, that's capable of emitting JavaScript and WebAssembly.
 * [JWebAssembly](https://github.com/i-net-software/JWebAssembly) ⭐ 1,056 | 🐛 22 | 🌐 Java | 📅 2026-11-21 - A Java bytecode to WebAssembly compiler. It can generate the WebAssembly binary or text format. It is written in Java itself and can be integrated with other Java build tools.
 * [Bytecoder](https://github.com/mirkosertic/Bytecoder) ⭐ 965 | 🐛 42 | 🌐 Java | 📅 2026-10-05 - A Rich Domain Model for Java Bytecode and Framework to interpret and transpile it to other languages such as JavaScript, OpenCL or WebAssembly.
-* [CheerpJ](https://github.com/leaningtech/cheerpj-meta) ⭐ 695 | 🐛 18 | 📅 2026-11-02 - A Java compiler for the web that converts any Java client application into standard HTML5/WebAssembly/JavaScript.
+* [CheerpJ](https://github.com/leaningtech/cheerpj-meta) ⭐ 696 | 🐛 18 | 📅 2026-11-02 - A Java compiler for the web that converts any Java client application into standard HTML5/WebAssembly/JavaScript.
 * [Rise JVM](https://github.com/AmazingRise/rise-jvm) ⭐ 15 | 🐛 0 | 🌐 JavaScript | 📅 2022-05-03 - Rise JVM is a minimal Java VM based on WASM. You can try it out [here](https://risehere.net/rise-jvm).
 
 ***
@@ -429,18 +429,18 @@ This repo contains a list of languages that currently compile to or have their V
 
 > JavaScript is a high-level, interpreted programming language that conforms to the ECMAScript specification. It is a language that is also characterized as dynamic, weakly typed, prototype-based and multi-paradigm.
 
-* [hermes](https://github.com/facebook/hermes) ⭐ 11,453 | 🐛 301 | 🌐 JavaScript | 📅 2026-11-21 - Hermes is a JavaScript engine optimized for fast start-up of React Native apps. It features ahead-of-time static optimization and compact bytecode. [Emscripten](https://github.com/facebook/hermes/blob/main/doc/Emscripten.md) ⭐ 11,453 | 🐛 301 | 🌐 JavaScript | 📅 2026-11-21 and [WASI](https://github.com/guest271314/hermes/blob/shermes-wasm/doc/WASI.md) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-18 support.
+* [hermes](https://github.com/facebook/hermes) ⭐ 11,454 | 🐛 304 | 🌐 JavaScript | 📅 2026-11-21 - Hermes is a JavaScript engine optimized for fast start-up of React Native apps. It features ahead-of-time static optimization and compact bytecode. [Emscripten](https://github.com/facebook/hermes/blob/main/doc/Emscripten.md) ⭐ 11,454 | 🐛 304 | 🌐 JavaScript | 📅 2026-11-21 and [WASI](https://github.com/guest271314/hermes/blob/shermes-wasm/doc/WASI.md) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-18 support.
 * [otto](https://github.com/robertkrimen/otto) ⭐ 8,462 | 🐛 75 | 🌐 Go | 📅 2026-11-20 - a JavaScript parser and interpreter written natively in Go.
-* [Boa](https://github.com/boa-dev/boa) ⭐ 7,708 | 🐛 267 | 🌐 Rust | 📅 2026-11-22 - an embeddable and experimental Javascript engine written in Rust. You can try it out [here](https://boajs.dev/boa/playground/).
-* [goja](https://github.com/dop251/goja) ⭐ 7,205 | 🐛 42 | 🌐 Go | 📅 2026-11-22 - an implementation of ECMAScript 5.1 in pure Go with emphasis on standard compliance and performance.
+* [Boa](https://github.com/boa-dev/boa) ⭐ 7,709 | 🐛 269 | 🌐 Rust | 📅 2026-11-22 - an embeddable and experimental Javascript engine written in Rust. You can try it out [here](https://boajs.dev/boa/playground/).
+* [goja](https://github.com/dop251/goja) ⭐ 7,207 | 🐛 42 | 🌐 Go | 📅 2026-11-22 - an implementation of ECMAScript 5.1 in pure Go with emphasis on standard compliance and performance.
 * [Duktape](https://github.com/svaarala/duktape) ⭐ 6,216 | 🐛 481 | 🌐 JavaScript | 📅 2026-09-04 - an embeddable Javascript engine, with a focus on portability and compact footprint that's capable of being run in the browser via WebAssembly.
-* [Porffor](https://github.com/CanadaHonk/porffor) ⭐ 5,456 | 🐛 57 | 🌐 JavaScript | 📅 2026-11-17 - a from-scratch experimental AOT optimizing JS/TS -> Wasm/C engine/compiler/runtime. You can try it out [here](https://porffor.dev/).
-* [Jint](https://github.com/sebastienros/jint) ⭐ 4,752 | 🐛 13 | 🌐 C# | 📅 2026-11-22 - an embeddable Javascript interpreter for .NET which can run on any modern .NET platform as it supports .NET Standard 2.0 and .NET 4.6.2 targets (and later).
+* [Porffor](https://github.com/CanadaHonk/porffor) ⭐ 5,458 | 🐛 57 | 🌐 JavaScript | 📅 2026-11-17 - a from-scratch experimental AOT optimizing JS/TS -> Wasm/C engine/compiler/runtime. You can try it out [here](https://porffor.dev/).
+* [Jint](https://github.com/sebastienros/jint) ⭐ 4,752 | 🐛 13 | 🌐 C# | 📅 2026-11-23 - an embeddable Javascript interpreter for .NET which can run on any modern .NET platform as it supports .NET Standard 2.0 and .NET 4.6.2 targets (and later).
 * [Javy](https://github.com/bytecodealliance/javy) ⭐ 2,777 | 🐛 22 | 🌐 Rust | 📅 2026-11-18 - a JavaScript to WebAssembly toolchain, capable of generating WASI-compatible modules from JS by embedding the QuickJS engine.
-* [quickjs-emscripten](https://github.com/justjake/quickjs-emscripten) ⭐ 1,748 | 🐛 53 | 🌐 TypeScript | 📅 2026-07-23 - Safely execute untrusted Javascript in your JS/TS, and execute synchronous code that uses async functions.
+* [quickjs-emscripten](https://github.com/justjake/quickjs-emscripten) ⭐ 1,748 | 🐛 54 | 🌐 TypeScript | 📅 2026-07-23 - Safely execute untrusted Javascript in your JS/TS, and execute synchronous code that uses async functions.
 * [sebastianwessel-quickjs](https://github.com/sebastianwessel/quickjs) ⭐ 956 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-08 - a typescript package to execute JavaScript and TypeScript code in a webassembly quickjs sandbox. You can try it out [here](https://sebastianwessel.github.io/quickjs/playground.html).
-* [wasmedge-quickjs](https://github.com/second-state/wasmedge-quickjs) ⭐ 565 | 🐛 64 | 🌐 JavaScript | 📅 2024-10-15 - A high-performance, secure, extensible, and OCI-complaint JavaScript runtime for WasmEdge.  Features TCP/UDP support via WasmEdge Sockets.
-* [jz](https://github.com/dy/jz) ⭐ 223 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-22 - A minimal, fast AOT compiler for a functional JavaScript subset to WebAssembly.
+* [wasmedge-quickjs](https://github.com/second-state/wasmedge-quickjs) ⭐ 566 | 🐛 64 | 🌐 JavaScript | 📅 2024-10-15 - A high-performance, secure, extensible, and OCI-complaint JavaScript runtime for WasmEdge.  Features TCP/UDP support via WasmEdge Sockets.
+* [jz](https://github.com/dy/jz) ⭐ 223 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-23 - A minimal, fast AOT compiler for a functional JavaScript subset to WebAssembly.
 * [SpiderMonkey](https://github.com/bytecodealliance/spidermonkey-wasm-rs) ⚠️ Archived - experimental Rust bindings and generic builtins for SpiderMonkey for building WASI-compatible modules from JavaScript.
 
 ***
@@ -459,7 +459,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > KCL is a constraint-based record & functional language mainly used in configuration and policy scenarios.
 
-* [KCLVM](https://github.com/KusionStack/KCLVM) ⭐ 2,448 | 🐛 14 | 🌐 Rust | 📅 2026-11-20 - LLVM-based KCL compiler, which can generate WASM.
+* [KCLVM](https://github.com/KusionStack/KCLVM) ⭐ 2,449 | 🐛 16 | 🌐 Rust | 📅 2026-11-23 - LLVM-based KCL compiler, which can generate WASM.
 
 ***
 
@@ -508,7 +508,7 @@ This repo contains a list of languages that currently compile to or have their V
 > Lobster is a statically typed language with flow-sensitive type inference and specialization, compile time reference counting (lifetime analysis) that looks a bit like Python. It was originally intended specifically for games.
 > Lobster has its own Wasm backend that compiles directly to linkable (with LLD) .wasm files.
 
-* [Lobster github](https://github.com/aardappel/lobster) ⭐ 2,846 | 🐛 16 | 🌐 C++ | 📅 2026-11-15
+* [Lobster github](https://github.com/aardappel/lobster) ⭐ 2,847 | 🐛 16 | 🌐 C++ | 📅 2026-11-15
 * [Lobster home](http://strlen.com/lobster/).
 * [Lobster docs](http://aardappel.github.io/lobster/README_FIRST.html)
 * [Compile to Wasm](http://aardappel.github.io/lobster/implementation.html) - how to compile.
@@ -529,13 +529,13 @@ This repo contains a list of languages that currently compile to or have their V
 > Lua is a lightweight, multi-paradigm programming language designed primarily for embedded systems and clients.\[2] Lua is cross-platform, since the interpreter is written in ANSI C, and has a relatively simple C API.
 > Lua was originally designed in 1993 as a language for extending software applications to meet the increasing demand for customization at the time.
 
-* [GopherLua](https://github.com/yuin/gopher-lua) ⭐ 7,012 | 🐛 128 | 🌐 Go | 📅 2026-04-01 - a Lua5.1(+ goto statement in Lua5.2) VM and compiler written in Go. It provides Go APIs that allow you to easily embed a scripting language to your Go host programs.
+* [GopherLua](https://github.com/yuin/gopher-lua) ⭐ 7,013 | 🐛 128 | 🌐 Go | 📅 2026-04-01 - a Lua5.1(+ goto statement in Lua5.2) VM and compiler written in Go. It provides Go APIs that allow you to easily embed a scripting language to your Go host programs.
 * [DCLua](https://github.com/milochristiansen/lua) ⭐ 921 | 🐛 1 | 🌐 Go | 📅 2026-07-17 - a Lua 5.3 VM and compiler written in Go. It's intended to allow easy embedding into Go programs, with minimal fuss and bother.
 * [WasmLua](https://github.com/vvanders/wasm_lua) ⭐ 804 | 🐛 5 | 🌐 C | 📅 2023-11-29 - a Lua VM running in the browser.
 * [Wasmoon](https://github.com/ceifa/wasmoon) ⭐ 713 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-20 - a high level Lua VM with JS bindings.
-* [Pluto](https://github.com/PlutoLang/Pluto) ⭐ 698 | 🐛 16 | 🌐 C++ | 📅 2026-11-18 - a superset of Lua 5.4 with a focus on general-purpose programming. You can try it out [here](https://pluto-lang.org/web/).
+* [Pluto](https://github.com/PlutoLang/Pluto) ⭐ 698 | 🐛 19 | 🌐 C++ | 📅 2026-11-23 - a superset of Lua 5.4 with a focus on general-purpose programming. You can try it out [here](https://pluto-lang.org/web/).
 * [Wasm2Lua](https://github.com/SwadicalRag/wasm2lua) ⭐ 221 | 🐛 15 | 🌐 WebAssembly | 📅 2021-12-14 - can compile WebAssembly modules to pure Lua (or with FFI LuaJIT for extra speed).
-* [Luwa](https://github.com/serprex/luwa) ⭐ 97 | 🐛 0 | 🌐 Lua | 📅 2026-11-22 - a Lua-to-wasm JIT compiler.
+* [Luwa](https://github.com/serprex/luwa) ⭐ 97 | 🐛 0 | 🌐 Lua | 📅 2026-11-23 - a Lua-to-wasm JIT compiler.
 * [erdian718/lua](https://github.com/erdian718/lua) ⭐ 27 | 🐛 1 | 🌐 Go | 📅 2023-09-15 (aka ofunc/lua) - a fork of DCLua, featuring IO capabilities, HTTP client, IoC, and more.
 * [PlutoScript](https://github.com/PlutoLang/PlutoScript) ⭐ 11 | 🐛 4 | 🌐 JavaScript | 📅 2026-10-27 - Pluto's extension aimed for web scripting. Provides JS interop and ability to use Pluto anywhere JavaScript works.
 
@@ -553,7 +553,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > MoonBit is an end-to-end programming language toolchain for cloud and edge computing using WebAssembly. The language is like Rust with GC support. The fast compiler is optimized to produce very compact WASM binaries.
 
-* [Core library](https://github.com/moonbitlang/core) ⭐ 1,253 | 🐛 167 | 🌐 MoonBit | 📅 2026-11-22 - open-sourced standard library. Compiler source code is not available yet.
+* [Core library](https://github.com/moonbitlang/core) ⭐ 1,253 | 🐛 162 | 🌐 MoonBit | 📅 2026-11-23 - open-sourced standard library. Compiler source code is not available yet.
 * [MoonBit](https://www.moonbitlang.com) - main website. You can try the language out [here](https://try.moonbitlang.com/).
 
 ***
@@ -572,7 +572,7 @@ This repo contains a list of languages that currently compile to or have their V
 > NerdLang is a substract of JS with some additions, focus on efficiency.
 > Nerd is a JavaScript native compiler aiming to make JavaScript universal, Nerd is able to compile native apps for Windows, Mac, Linux, iOS, Android, Raspberry, STM32, Arduino, Web (including WASM), and more.
 
-* [Nerd](https://github.com/NerdLang/nerd) ⭐ 3,599 | 🐛 16 | 🌐 C++ | 📅 2023-01-25 - main repository.
+* [Nerd](https://github.com/NerdLang/nerd) ⭐ 3,598 | 🐛 16 | 🌐 C++ | 📅 2023-01-25 - main repository.
 
 ***
 
@@ -580,7 +580,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Never is a simple functional programming language. Technically it may be classified as syntactically scoped, strongly typed, call by value, functional programming language.
 
-* [Never](https://github.com/never-lang/never) ⭐ 460 | 🐛 2 | 🌐 C | 📅 2024-05-12 - project repository
+* [Never](https://github.com/never-lang/never) ⭐ 459 | 🐛 2 | 🌐 C | 📅 2024-05-12 - project repository
 * [Never on the Web](https://never-lang.readthedocs.io/en/latest/never-web/) - Never language demo
 
 ***
@@ -589,7 +589,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > A fringe language with some beautiful design patterns.
 
-* [nlvm](https://github.com/arnetheduck/nlvm) ⭐ 782 | 🐛 14 | 🌐 Nim | 📅 2026-09-26 - LLVM-based compiler for Nim with a WebAssembly target supported out of the box
+* [nlvm](https://github.com/arnetheduck/nlvm) ⭐ 782 | 🐛 13 | 🌐 Nim | 📅 2026-09-26 - LLVM-based compiler for Nim with a WebAssembly target supported out of the box
 * [nwasm](https://github.com/stisa/nwasm) ⭐ 51 | 🐛 1 | 📅 2020-09-01 - a webassembly backend for nim.
 * [Nim wasm helpers](https://github.com/Feneric/nim-wasm-helpers) ⭐ 27 | 🐛 2 | 📅 2019-01-19 - a helper to set up a VM configured to build WebAssembly code using Nim.
 
@@ -653,9 +653,9 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Python is an open source interpreted high-level programming language for general-purpose programming. Created by Guido van Rossum and first released in 1991, Python has a design philosophy that emphasizes code readability, notably using significant whitespace. It provides constructs that enable clear programming on both small and large scales.
 
-* [RustPython](https://github.com/RustPython/RustPython) ⭐ 22,498 | 🐛 329 | 🌐 Rust | 📅 2026-11-22 - A Python 3 interpreter written in Rust. Check the demo [here](https://rustpython.github.io/demo/)
-* [MicroPython](https://github.com/micropython/micropython/tree/master/ports/webassembly) ⭐ 22,218 | 🐛 1,599 | 🌐 C | 📅 2026-11-21 - a lean and efficient Python implementation for microcontrollers and constrained systems.
-* [Pyodide](https://github.com/iodide-project/pyodide) ⭐ 14,948 | 🐛 410 | 🌐 Python | 📅 2026-11-20 - a port of Python to WebAssembly that includes the core packages of the scientific Python stack (Numpy, Pandas, matplotlib).  Objects transparently convert and share between Python and Javascript.
+* [RustPython](https://github.com/RustPython/RustPython) ⭐ 22,504 | 🐛 348 | 🌐 Rust | 📅 2026-11-23 - A Python 3 interpreter written in Rust. Check the demo [here](https://rustpython.github.io/demo/)
+* [MicroPython](https://github.com/micropython/micropython/tree/master/ports/webassembly) ⭐ 22,223 | 🐛 1,603 | 🌐 C | 📅 2026-11-21 - a lean and efficient Python implementation for microcontrollers and constrained systems.
+* [Pyodide](https://github.com/iodide-project/pyodide) ⭐ 14,952 | 🐛 412 | 🌐 Python | 📅 2026-11-23 - a port of Python to WebAssembly that includes the core packages of the scientific Python stack (Numpy, Pandas, matplotlib).  Objects transparently convert and share between Python and Javascript.
 * [WebAssembly Language Runtimes](https://github.com/vmware-labs/webassembly-language-runtimes) ⭐ 366 | 🐛 28 | 🌐 Shell | 📅 2024-06-05 - up-to-date CPython prebuilt for WASI
 * [micropython-wasm](https://github.com/rafi16jan/micropython-wasm) ⭐ 54 | 🐛 5 | 🌐 JavaScript | 📅 2022-11-16 - MicroPython build which features wide JS interop, e.g. waiting for JS promises.
 * [RPython](https://github.com/soIu/rpython) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2023-06-16 - A RPython (PyPy's Restricted Python) to WebAssembly compiler
@@ -686,7 +686,7 @@ This repo contains a list of languages that currently compile to or have their V
 >
 > By its author, "Rebol rebels against the idea that modern software must be large and complex".
 
-* [Rye](https://github.com/refaktor/rye) ⭐ 711 | 🐛 2 | 🌐 Go | 📅 2026-11-20 - Rye is a high level, dynamic programming language based on ideas from Rebol, flavored by Factor, \*nix shells and Golang. Implemented in Golang. You can try it out [here](https://ryelang.org/).
+* [Rye](https://github.com/refaktor/rye) ⭐ 711 | 🐛 2 | 🌐 Go | 📅 2026-11-22 - Rye is a high level, dynamic programming language based on ideas from Rebol, flavored by Factor, \*nix shells and Golang. Implemented in Golang. You can try it out [here](https://ryelang.org/).
 * [Ren-C](https://github.com/metaeducation/ren-c) ⭐ 143 | 🐛 85 | 🌐 C | 📅 2026-11-18 - Ren-C is a deeply redesigned derivative of the Rebol 3 codebase. Features "user-friendly" API for C and JavaScript. It has WASM-powered [Ren-C's replpad-js](https://github.com/hostilefork/replpad-js) ⭐ 15 | 🐛 36 | 🌐 JavaScript | 📅 2026-11-18 - interactive Web Console for Rebol language (Ren-C branch).
 
 ***
@@ -695,7 +695,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Open Policy Agent (OPA) is an open source, general-purpose policy engine that unifies policy enforcement across the stack. Rego is a high-level declarative policy language purpose-built for expressing policies over complex hierarchical data structures.
 
-* [OPA-Wasm](https://github.com/open-policy-agent/opa/tree/main/wasm) ⭐ 12,505 | 🐛 275 | 🌐 Go | 📅 2026-11-21 - Compilation and evaluation of Rego policies using Wasm.
+* [OPA-Wasm](https://github.com/open-policy-agent/opa/tree/main/wasm) ⭐ 12,510 | 🐛 277 | 🌐 Go | 📅 2026-11-23 - Compilation and evaluation of Rego policies using Wasm.
 * [npm-opa-wasm](https://github.com/open-policy-agent/npm-opa-wasm) ⭐ 161 | 🐛 17 | 🌐 JavaScript | 📅 2026-07-10 - NPM module providing an SDK for using Wasm compiled OPA policies.
 * [rust-opa-wasm](https://github.com/matrix-org/rust-opa-wasm) ⭐ 81 | 🐛 12 | 🌐 Rust | 📅 2026-11-09 - A crate to use OPA policies compiled to Wasm.
 * [dotnet-opa-wasm](https://github.com/christophwille/dotnet-opa-wasm) ⭐ 45 | 🐛 9 | 🌐 C# | 📅 2026-09-18 - Call OPA policies in Wasm from C# .NET Core.
@@ -709,7 +709,7 @@ This repo contains a list of languages that currently compile to or have their V
 > Ring is a Simple, Small, and Flexible practical general-purpose multi-paradigm language. The supported programming paradigms are Imperative, Procedural, Object-Oriented, Functional, Metaprogramming, Declarative programming using nested structures, and Natural programming.
 > The language is portable (MS-DOS, Windows, Linux, macOS, Android, WebAssembly, etc.) and can be used to create Console, GUI, Web, Games, and Mobile applications.
 
-* [Ring](https://github.com/ring-lang/ring) ⭐ 1,475 | 🐛 2 | 🌐 C | 📅 2026-11-22 - main repository. You can try it out [here](https://tio.run/#ring).
+* [Ring](https://github.com/ring-lang/ring) ⭐ 1,476 | 🐛 0 | 🌐 C | 📅 2026-11-23 - main repository. You can try it out [here](https://tio.run/#ring).
 * [WASM apps in Ring](https://ring-lang.github.io/doc1.19/qtwebassembly.html#online-applications) - list of demo web applications implemented in Ring.
 
 ***
@@ -718,9 +718,9 @@ This repo contains a list of languages that currently compile to or have their V
 
 > A fast, friendly, functional language. Compiles to machine code or WASM. Roc is a direct descendant of the Elm programming language.
 
-* [roc](https://github.com/roc-lang/roc) ⭐ 6,204 | 🐛 263 | 🌐 Zig | 📅 2026-11-22 - main repository. You can try it out [here](https://www.roc-lang.org/#try-roc).
-* [basic-cli](https://github.com/roc-lang/basic-cli) ⭐ 124 | 🐛 17 | 🌐 Rust | 📅 2026-11-13 - a Roc [platform](https://github.com/roc-lang/roc/wiki/Roc-concepts-explained#platform) ⭐ 6,204 | 🐛 263 | 🌐 Zig | 📅 2026-11-22 to work with files, commands, HTTP, TCP, command line arguments, etc.
-* [basic-webserver](https://github.com/roc-lang/basic-webserver) ⭐ 110 | 🐛 14 | 🌐 HTML | 📅 2026-11-21 - a basic Web Server for Roc.
+* [roc](https://github.com/roc-lang/roc) ⭐ 6,207 | 🐛 274 | 🌐 Zig | 📅 2026-11-23 - main repository. You can try it out [here](https://www.roc-lang.org/#try-roc).
+* [basic-cli](https://github.com/roc-lang/basic-cli) ⭐ 124 | 🐛 17 | 🌐 Rust | 📅 2026-11-13 - a Roc [platform](https://github.com/roc-lang/roc/wiki/Roc-concepts-explained#platform) ⭐ 6,207 | 🐛 274 | 🌐 Zig | 📅 2026-11-23 to work with files, commands, HTTP, TCP, command line arguments, etc.
+* [basic-webserver](https://github.com/roc-lang/basic-webserver) ⭐ 110 | 🐛 14 | 🌐 HTML | 📅 2026-11-22 - a basic Web Server for Roc.
 
 ***
 
@@ -729,9 +729,9 @@ This repo contains a list of languages that currently compile to or have their V
 > Ruby is an open source interpreted high-level programming language for general-purpose programming. Created by Matz. Ruby has a design philosophy that emphasizes code readability, notably using as few sigils (special chars`:.{}%[]&=>;`) as possible.
 
 * [Artichoke](https://github.com/artichoke/artichoke/blob/f8e9881403a50c3ba7e2b1ffc16f205c0b5e0255/VISION.md#design-and-goals) ⚠️ Archived - a Ruby implementation written in Rust and Ruby. You can try it out here: <https://artichoke.run>
-* [ruby.wasm](https://github.com/ruby/ruby.wasm/) ⭐ 878 | 🐛 44 | 🌐 Ruby | 📅 2026-11-22 - a collection of "official" WebAssembly ports of the CRuby. You can
+* [ruby.wasm](https://github.com/ruby/ruby.wasm/) ⭐ 878 | 🐛 44 | 🌐 Ruby | 📅 2026-11-23 - a collection of "official" WebAssembly ports of the CRuby. You can
   try it out [here](https://try.ruby-lang.org/playground/#code=puts+RUBY_DESCRIPTION\&engine=cruby-3.2.0)
-* [run.rb](https://github.com/jasoncharnes/run.rb) ⭐ 596 | 🐛 31 | 🌐 JavaScript | 📅 2022-12-10 run.rb - allows you to run Ruby code in the browser
+* [run.rb](https://github.com/jasoncharnes/run.rb) ⭐ 595 | 🐛 31 | 🌐 JavaScript | 📅 2022-12-10 run.rb - allows you to run Ruby code in the browser
 * [WebAssembly Language Runtimes](https://github.com/vmware-labs/webassembly-language-runtimes) ⭐ 366 | 🐛 28 | 🌐 Shell | 📅 2024-06-05 - up-to-date MRI Ruby prebuilt for WASI
 * [Ruvy](https://github.com/Shopify/ruvy) ⚠️ Archived - toolchain for bundling ruby.wasm pre-initialized and bundled with Ruby code
 * [rlang](https://github.com/ljulliar/rlang) ⭐ 39 | 🐛 0 | 🌐 Ruby | 📅 2022-11-16 Rlang - a (subset of) Ruby to WebAssembly compiler
@@ -823,7 +823,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > V is a statically typed compiled programming language designed for building maintainable software.
 
-* [V](https://github.com/vlang/v) ⭐ 38,121 | 🐛 398 | 🌐 V | 📅 2026-11-22 - main repository. You can try it out [here](https://play.vlang.io/)
+* [V](https://github.com/vlang/v) ⭐ 38,125 | 🐛 438 | 🌐 V | 📅 2026-11-23 - main repository. You can try it out [here](https://play.vlang.io/)
 
 ***
 
@@ -831,7 +831,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > A fast and lightweight safe, garbage-collected systems programming language. Its compiler produces optimized, standalone native executables, WebAssembly modules, or JARs for the JVM.
 
-* [Virgil](https://github.com/titzer/virgil) ⭐ 1,430 | 🐛 40 | 🌐 Shell | 📅 2026-11-15 - main repository.
+* [Virgil](https://github.com/titzer/virgil) ⭐ 1,431 | 🐛 40 | 🌐 Shell | 📅 2026-11-15 - main repository.
 
 ***
 
@@ -883,7 +883,7 @@ This repo contains a list of languages that currently compile to or have their V
 
 > Yes, WebAssembly. `Wasm3` is the fastest WebAssembly interpreter, that enables WebAssembly self-hosting.
 
-* [Wasm3](https://github.com/wasm3/wasm3) ⭐ 8,091 | 🐛 21 | 🌐 C | 📅 2026-09-30 - main repository.
+* [Wasm3](https://github.com/wasm3/wasm3) ⭐ 8,093 | 🐛 22 | 🌐 C | 📅 2026-09-30 - main repository.
 * [Wasm3 on WAPM](https://wapm.io/package/vshymanskyy/wasm3) - WAPM package.
 
 ***
@@ -933,4 +933,4 @@ To the extent possible under law, [Steve Akinyemi](https://github.com/appcypher)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
